@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#b8892b">
-<title>متاحف مصرية · الروابط الرسمية للمتاحف</title>
+<title>متاحف مصرية · المواعيد والتواصل والروابط الرسمية</title>
 <style>
   :root{
     --cream:#fbf6ea;
@@ -58,26 +58,16 @@
     color:var(--ink-soft);
     font-size:15px;
     margin:22px auto 4px;
-    max-width:44ch;
+    max-width:46ch;
   }
   .list{margin:18px 0 0;padding:0;list-style:none}
   .card{
-    display:block;
-    text-decoration:none;
-    color:inherit;
     background:#fffdf7;
     border:1px solid rgba(184,137,43,.30);
     border-radius:14px;
     padding:16px 16px 14px;
     margin:14px 0;
     box-shadow:0 1px 0 rgba(184,137,43,.08);
-    transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
-  }
-  .card:active{transform:scale(.995)}
-  .card:hover,.card:focus{
-    border-color:var(--gold);
-    box-shadow:0 4px 16px rgba(184,137,43,.16);
-    outline:none;
   }
   .row{display:flex;align-items:baseline;gap:10px}
   .num{
@@ -103,11 +93,35 @@
     margin:4px 0 6px;
   }
   .meta{margin:0;color:var(--ink-soft);font-size:14px}
+  .visit{margin:12px 0 0;padding-top:12px;border-top:1px dashed rgba(184,137,43,.30)}
+  .vi{display:flex;gap:9px;align-items:flex-start;margin:0 0 9px}
+  .vi:last-child{margin-bottom:0}
+  .lbl{
+    flex:0 0 auto;
+    font-size:12px;font-weight:700;color:var(--gold);
+    background:rgba(184,137,43,.10);
+    border:1px solid rgba(184,137,43,.28);
+    border-radius:6px;
+    padding:1px 7px;
+    line-height:1.75;
+    white-space:nowrap;
+    margin-top:1px;
+  }
+  .val{margin:0;font-size:14px;color:var(--ink);line-height:1.7}
+  .val .sub{display:block;color:var(--ink-soft);font-size:12.5px;margin-top:2px}
+  .tel{
+    color:var(--ink);font-weight:700;text-decoration:none;
+    direction:ltr;display:inline-block;
+    font-family:Georgia,"Times New Roman",serif;letter-spacing:.03em;
+    border-bottom:1px solid rgba(184,137,43,.45);
+  }
+  .tel:hover{color:var(--gold);border-bottom-color:var(--gold)}
   .go{
     display:flex;align-items:center;justify-content:space-between;
-    margin-top:10px;padding-top:10px;
+    margin-top:12px;padding-top:10px;
     border-top:1px dashed rgba(184,137,43,.35);
     color:var(--gold);font-weight:700;font-size:14px;
+    text-decoration:none;
   }
   .go .dom{
     font-family:Georgia,"Times New Roman",serif;
@@ -122,6 +136,11 @@
   }
   footer .mark{color:var(--gold);font-weight:700}
   .note{font-size:12px;color:var(--ink-soft);margin-top:8px}
+  .sources{
+    font-size:12px;color:var(--ink-soft);margin-top:14px;
+    text-align:right;line-height:1.9;
+  }
+  .sources a{color:var(--ink-soft);text-decoration:underline}
 </style>
 </head>
 <body>
@@ -133,65 +152,129 @@
 </header>
 
 <main class="wrap">
-  <p class="lead">المواقع الرسمية للمتاحف الثمانية الواردة في الكتيب، للاطلاع على مواعيد الزيارة والتذاكر والخدمات وبيانات التواصل.</p>
+  <p class="lead">مواعيد الزيارة وبيانات التواصل للمتاحف الثمانية الواردة في الكتيب، مع رابط الموقع الرسمي لكل متحف.</p>
 
   <ul class="list">
 
-    <li><a class="card" href="https://gem.eg/" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">١</span><h2 class="name">المتحف المصري الكبير</h2></div>
       <span class="en2">The Grand Egyptian Museum</span>
       <p class="meta">الجيزة · افتُتح عام ٢٠٢٥ · المجموعة الكاملة للملك توت عنخ آمون</p>
-      <div class="go"><span>الموقع الرسمي</span><span class="dom">gem.eg <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">يوميًا ما عدا السبت والأربعاء: المجمع ٨:٣٠ص–٧م، القاعات ٩ص–٦م (آخر تذكرة ٥م)<span class="sub">السبت والأربعاء: المجمع ٨:٣٠ص–١٠م، القاعات ٩ص–٩م (آخر تذكرة ٨م)</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:+20235317344">+20 2 3531 7344</a><span class="sub">رقم التذاكر والمعاملات المالية (eAswaaq Misr) حسب موقع المتحف. الاستفسارات العامة عبر صفحة «اتصل بنا» على gem.eg.</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://gem.eg/" target="_blank" rel="noopener"><span>الموقع الرسمي</span><span class="dom">gem.eg <span class="arrow">↖</span></span></a>
+    </div></li>
 
-    <li><a class="card" href="https://nmec.gov.eg/" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">٢</span><h2 class="name">المتحف القومي للحضارة المصرية</h2></div>
       <span class="en2">National Museum of Egyptian Civilization</span>
       <p class="meta">القاهرة · الفسطاط، عين الصيرة · قاعة المومياوات الملكية</p>
-      <div class="go"><span>الموقع الرسمي</span><span class="dom">nmec.gov.eg <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">السبت–الخميس: ٩ص–٥م (آخر تذكرة ٤م)<span class="sub">الجمعة: ٩ص–٥م (آخر تذكرة ٤م) وفترة مسائية ٦م–٩م (آخر تذكرة ٨م)</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:+20235317344">+20 2 3531 7344</a><span class="sub">info@nmec.gov.eg</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://nmec.gov.eg/" target="_blank" rel="noopener"><span>الموقع الرسمي</span><span class="dom">nmec.gov.eg <span class="arrow">↖</span></span></a>
+    </div></li>
 
-    <li><a class="card" href="https://egymonuments.gov.eg/ar/museums/egyptian-museum" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">٣</span><h2 class="name">المتحف المصري بالتحرير</h2></div>
       <span class="en2">The Egyptian Museum · Tahrir</span>
       <p class="meta">القاهرة · ميدان التحرير · افتُتح عام ١٩٠٢</p>
-      <div class="go"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">يوميًا: ٨ص–٥م<span class="sub">شباك التذاكر يغلق ٤م</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:+20225796948">+20 2 2579 6948</a><span class="sub">egyptianmuseum@moantiq.gov.eg</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://egymonuments.gov.eg/ar/museums/egyptian-museum" target="_blank" rel="noopener"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></a>
+    </div></li>
 
-    <li><a class="card" href="https://www.egymonuments.com/details/LuxorMuseum" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">٤</span><h2 class="name">متحف الأقصر</h2></div>
       <span class="en2">Luxor Museum</span>
       <p class="meta">الأقصر · كورنيش النيل · افتُتح عام ١٩٧٥</p>
-      <div class="go"><span>الصفحة الرسمية والتذاكر</span><span class="dom">egymonuments.com <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">يوميًا: صباحًا ٩ص–٢م، مساءً ٥م–٩م<span class="sub">في رمضان: ٩ص–٣م. صفحة التذاكر الرسمية تذكر مواعيد صيف وشتاء مختلفة لآخر موعد للدخول.</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:19654">19654</a><span class="sub">الخط الساخن لوزارة السياحة والآثار</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://www.egymonuments.com/details/LuxorMuseum" target="_blank" rel="noopener"><span>الصفحة الرسمية والتذاكر</span><span class="dom">egymonuments.com <span class="arrow">↖</span></span></a>
+    </div></li>
 
-    <li><a class="card" href="https://egymonuments.gov.eg/ar/museums/mummification-museum" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">٥</span><h2 class="name">متحف التحنيط</h2></div>
       <span class="en2">Museum of Mummification</span>
       <p class="meta">الأقصر · كورنيش النيل، بالقرب من معبد الأقصر · افتُتح عام ١٩٩٧</p>
-      <div class="go"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">يوميًا: ٩ص–٢م (شباك التذاكر يغلق ١م) و٥م–٩م (شباك التذاكر يغلق ٨م)<span class="sub">في رمضان: ٩ص–٣م</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:19654">19654</a><span class="sub">الخط الساخن لوزارة السياحة والآثار</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://egymonuments.gov.eg/ar/museums/mummification-museum" target="_blank" rel="noopener"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></a>
+    </div></li>
 
-    <li><a class="card" href="https://egymonuments.gov.eg/ar/archaeological-sites/karnak/" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">٦</span><h2 class="name">المتحف المفتوح بالكرنك</h2></div>
       <span class="en2">Karnak Open Air Museum</span>
       <p class="meta">الأقصر · داخل مجمع معابد الكرنك · المقصورة البيضاء والحمراء</p>
-      <div class="go"><span>صفحة الكرنك الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">مجمع الكرنك: يوميًا ٦ص–٥م<span class="sub">المتحف المفتوح داخل المجمع، ولا توجد له مواعيد منفصلة معلنة على موقع الوزارة.</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:19654">19654</a><span class="sub">الخط الساخن لوزارة السياحة والآثار</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://egymonuments.gov.eg/ar/archaeological-sites/karnak/" target="_blank" rel="noopener"><span>صفحة الكرنك الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></a>
+    </div></li>
 
-    <li><a class="card" href="https://egymonuments.gov.eg/ar/museums/nubia-museum" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">٧</span><h2 class="name">متحف النوبة</h2></div>
       <span class="en2">Nubia Museum</span>
       <p class="meta">أسوان · شارع الفنادق · افتُتح عام ١٩٩٧</p>
-      <div class="go"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">يوميًا: ٩ص–٥م (آخر تذكرة ٤م)<span class="sub">الخميس والجمعة أيضًا: ٦م–٩م (آخر تذكرة ٨م). في رمضان: ٩ص–٣م</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:19654">19654</a><span class="sub">الخط الساخن لوزارة السياحة والآثار</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://egymonuments.gov.eg/ar/museums/nubia-museum" target="_blank" rel="noopener"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></a>
+    </div></li>
 
-    <li><a class="card" href="https://egymonuments.gov.eg/ar/museums/imhotep-museum" target="_blank" rel="noopener">
+    <li><div class="card">
       <div class="row"><span class="num">٨</span><h2 class="name">متحف إيمحتب بسقارة</h2></div>
       <span class="en2">Imhotep Museum · Saqqara</span>
       <p class="meta">سقارة، الجيزة · افتُتح عام ٢٠٠٦ · مكتشفات منطقة سقارة</p>
-      <div class="go"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></div>
-    </a></li>
+      <div class="visit">
+        <div class="vi"><span class="lbl">المواعيد</span>
+          <p class="val">يوميًا: ٨ص–٥م (شباك التذاكر يغلق ٤م)<span class="sub">في رمضان: ٩ص–٣م</span></p>
+        </div>
+        <div class="vi"><span class="lbl">التواصل</span>
+          <p class="val"><a class="tel" href="tel:19654">19654</a><span class="sub">الخط الساخن لوزارة السياحة والآثار</span></p>
+        </div>
+      </div>
+      <a class="go" href="https://egymonuments.gov.eg/ar/museums/imhotep-museum" target="_blank" rel="noopener"><span>صفحة المتحف الرسمية</span><span class="dom">egymonuments.gov.eg <span class="arrow">↖</span></span></a>
+    </div></li>
 
   </ul>
 
@@ -199,6 +282,9 @@
     <div class="mark">متاحف مصرية</div>
     <div>جميع الروابط المذكورة أعلاه رسمية، وتفتح في نافذة جديدة.</div>
     <div class="note">وزارة السياحة والآثار · المجلس الأعلى للآثار</div>
+    <div class="sources">
+      المصادر: صفحات المتاحف على موقع وزارة السياحة والآثار (egymonuments.gov.eg) وموقع الوزارة (mota.gov.eg) والخط الساخن ١٩٦٥٤، والمواقع الرسمية للمتاحف: <a href="https://gem.eg/" target="_blank" rel="noopener">gem.eg</a>، <a href="https://nmec.gov.eg/" target="_blank" rel="noopener">nmec.gov.eg</a>، <a href="https://www.egyptianmuseumcairo.com/egyptian-museum-cairo/" target="_blank" rel="noopener">egyptianmuseumcairo.com</a>، وصفحة تذاكر متحف الأقصر على <a href="https://www.egymonuments.com/details/LuxorMuseum" target="_blank" rel="noopener">egymonuments.com</a>. البيانات محدَّثة في ٢١ ديسمبر ٢٠٢٦، والمواعيد تتغير موسميًا فيُفضَّل التأكد قبل الزيارة.
+    </div>
   </footer>
 </main>
 </body>
